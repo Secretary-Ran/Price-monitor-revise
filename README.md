@@ -10,6 +10,20 @@
 
 用户自行设定指定商品的监控价格，运行脚本周期性爬取价格数据。当商品价格降至用户设定的目标价（或折扣力度超过阈值）时，自动发送邮件提醒。
 
+## 原项目
+
+本项目 fork 自 [qqxx6661/Price-monitor](https://github.com/qqxx6661/Price-monitor)，感谢原作者的开源贡献。
+
+## 本仓库改动
+
+| 类别 | 内容 |
+| --- | --- |
+| **新增** | `crawler_playwright.py` — Playwright 异步爬虫，替代 Selenium，支持 Edge 免下载、pageConfig 名称提取、route 拦截价格 API、反检测注入 |
+| **新增** | `sql_operator.check_user_price_reasonable()` — 首次爬取时自动判断用户目标价是否合理（已低于目标 / 低于历史最低 / 疑似输入错误） |
+| **新增** | `consumer_jd_crawl.mail_fill_reasonability()` — 目标价不合理时自动发送提醒邮件 |
+| **重构** | `README.md` — 补充项目架构图、数据流、反反爬措施一览、快速开始指南 |
+| **诊断** | 京东当前反爬体系完整诊断（TLS 指纹 + JS fetch 劫持 + DOM 剥离）并文档化 |
+
 **声明：本脚本没有涉及京东账号登录，没有抓取任何京东敏感信息，仅在手动执行一次脚本时读取京东公开商品页面的商品名称和价格。如有任何敏感侵权问题，请联系我删除。**
 
 ---
