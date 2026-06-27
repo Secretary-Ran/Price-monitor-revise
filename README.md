@@ -8,11 +8,11 @@
 
 ## 简介
 
-用户自行设定指定商品的监控价格，运行脚本周期性爬取价格数据。当商品价格降至用户设定的目标价（或折扣力度超过阈值）时，自动发送邮件提醒。
+该项目用于学习爬虫源于(https://github.com/qqxx6661/Price-monitor）用户自行设定指定商品的监控价格，运行脚本周期性爬取价格数据。当商品价格降至用户设定的目标价（或折扣力度超过阈值）时，自动发送邮件提醒。
 
 ## 原项目
 
-本项目 fork 自 [qqxx6661/Price-monitor](https://github.com/qqxx6661/Price-monitor)，感谢原作者的开源贡献。
+本项目 fork 自 [qqxx6661/Price-monitor](https://github.com/qqxx6661/Price-monitor)，再次感谢原作者的开源贡献。
 
 ## 本仓库改动
 
